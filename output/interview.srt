@@ -1,0 +1,92 @@
+1
+00:00:00,000 --> 00:00:08,800
+HOST: Welcome to our research segment. This interview is AI-generated for academic research. Today we’re unpacking insights from last season’s women’s lacrosse data.
+
+2
+00:00:09,200 --> 00:00:19,600
+HOST: If you had to pick one player to realistically add two extra wins next season with targeted improvement, who is it, and what’s the exact plan?
+
+3
+00:00:19,850 --> 00:00:37,050
+GUEST: Emma Tyrrell. She’s already at roughly 4.2 points per game with about fifty-two percent shooting and around 1.3 turnovers per game. If she nudges finishing to fifty-five percent and trims turnovers to around one per game, the close-game math moves in our favor.
+
+4
+00:00:37,300 --> 00:00:41,700
+HOST: Is the offense more constrained by shot volume or by finishing?
+
+5
+00:00:41,950 --> 00:00:55,150
+GUEST: Volume. Our top finishers are already above fifty percent, but team attempts hover near twenty per game. Increasing attempts by about twenty percent—up to roughly twenty-four—drives the bigger scoring lift without sacrificing quality.
+
+6
+00:00:55,400 --> 00:01:00,200
+HOST: Give me one offensive KPI and one defensive KPI with realistic targets.
+
+7
+00:01:00,450 --> 00:01:14,050
+GUEST: Offense: goals per game—raise from around sixteen and a half to twenty. Defense: turnovers—cut from about nineteen to fifteen per game with late-clock rules and a possession-safety unit when the margin hits minus two.
+
+8
+00:01:14,300 --> 00:01:19,100
+HOST: Who leads your balanced impact index that blends scoring and gritty plays?
+
+9
+00:01:19,350 --> 00:01:27,750
+GUEST: Tyrrell again. Scoring volume plus steady ground balls keeps her at the top when you weight points, GBs, and caused turnovers.
+
+10
+00:01:28,000 --> 00:01:32,400
+HOST: Name your high-volume, high-efficiency scorers and what to do with them.
+
+11
+00:01:32,650 --> 00:01:47,050
+GUEST: Olivia Adamson—fifty-eight goals at roughly fifty-three percent—and Emma Tyrrell—seventy goals at around fifty-two percent—both deserve a green light. Target about one hundred twenty shots for Adamson and one hundred forty for Tyrrell, emphasizing high-angle, assisted looks.
+
+12
+00:01:47,300 --> 00:01:51,700
+HOST: Draw controls swing possessions. Who should we develop without inflating fouls?
+
+13
+00:01:51,950 --> 00:02:02,350
+GUEST: Katie Goodale. She won forty-seven draws but had forty-five fouls. With stance and timing work, push to fifty-six draws while keeping fouls at or below forty.
+
+14
+00:02:02,600 --> 00:02:06,200
+HOST: Who’s turnover-prone statistically, and what are your coaching interventions?
+
+15
+00:02:06,450 --> 00:02:20,850
+GUEST: Players below one point per game with high usage trend above one turnover per game. Clarify roles—creators versus finishers—and when the turnover margin is minus two, cap risky skip passes and default to a safety set.
+
+16
+00:02:21,100 --> 00:02:26,700
+HOST: Would you tweak roles or lineups to add five to ten percent more points?
+
+17
+00:02:26,950 --> 00:02:40,550
+GUEST: Yes—feature Tyrrell as a primary finisher in defined sets. Ten extra goals gets us a meaningful portion of that range. Risk is over-reliance; mitigation is decoy actions that free Adamson and a third option.
+
+18
+00:02:40,800 --> 00:02:44,800
+HOST: Call out outliers in shooting efficiency and the coaching action.
+
+19
+00:02:45,050 --> 00:03:00,250
+GUEST: Positive outliers like Adamson and Tyrrell, both well above team percentage—scale up usage and track shot quality by shots-on-goal rate. Negative outliers like Coco Vandiver, Katie Goodale, and Hallie Simkins need gatekeeping to only take on-net, high-probability looks.
+
+20
+00:03:00,500 --> 00:03:03,700
+HOST: Week one practice changes—what are the top three?
+
+21
+00:03:03,950 --> 00:03:13,950
+GUEST: Daily ground-ball ladder, a ten-minute shot-quality block with angle constraints, and a two-minute pressure drill that starts at minus one turnover to build late-game poise.
+
+22
+00:03:14,200 --> 00:03:16,600
+HOST: Give me your concise off-season plan.
+
+23
+00:03:16,850 --> 00:03:33,250
+GUEST: One, raise goals per game from roughly sixteen and a half to twenty by boosting elite finisher usage. Two, cut turnovers from about nineteen to fifteen with decision rules. Three, lift ground balls to around twelve hundred through daily competitive reps.
+
