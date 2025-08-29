@@ -1,0 +1,7 @@
+pyttsx3==2.90
+pydub==0.25.1
+soundfile==0.12.1
+numpy==2.0.1
+PyYAML==6.0.2
+# Windows-only dependency for TTS:
+pywin32; platform_system=="Windows"

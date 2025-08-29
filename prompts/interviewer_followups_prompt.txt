@@ -1,0 +1,1 @@
+Given the guest’s last answer, write one sharp follow‑up demanding a specific number or example (max 20 words). Keep it natural.
